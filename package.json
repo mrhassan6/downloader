@@ -1,0 +1,10 @@
+{
+  "name": "daily-downloader",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Downloads dynamic JSON data daily at 23:58",
+  "main": "downloader.js",
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  }
+}
